@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.proofcreationkenya.co.ke/sitemap.xml
